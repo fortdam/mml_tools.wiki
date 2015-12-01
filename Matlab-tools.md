@@ -6,10 +6,12 @@
 ## Usage
 ### Raw Picture Read
 ` data = read_qualcomm_raw(file_path, width, height, format);`
+
 Read the raw data and save it into a data array
 
 ### Show Raw Picture
 ` show_raw_pic(data, pattern)`
+
 Display the raw picture which is returned from "read_qualcomm_raw()"
 
 
