@@ -4,11 +4,12 @@
 * Launch Matlab, add the folders to the path.
 
 ## Usage
+Check the code / comment for more details of in/out parameters
+
 ### Raw Picture Read
 ` data = read_qualcomm_raw(file_path, width, height, format);`
 
 Read the raw data and save it into a data array
-
 ### Show Raw Picture
 ` show_raw_pic(data, pattern)`
 
@@ -27,3 +28,12 @@ Test the mcc diff and generate the report
 `test_mcc_gui(num)`
 
 A GUI version to test mcc diff and generate report
+
+### OECF test
+` test_oecf(in_file, out_file)`
+
+Test the oecf(tone curve) and generate the report
+
+` test_oecf_gui()`
+
+The GUI version to test oecf(tone curve) and generate the report
