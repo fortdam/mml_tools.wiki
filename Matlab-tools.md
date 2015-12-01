@@ -15,6 +15,15 @@ Read the raw data and save it into a data array
 Display the raw picture which is returned from "read_qualcomm_raw()"
 
 ### PD extraction & compensation
-` function [left, right, comp_raw] = raw_pd_extract(raw_image, pd_pattern)`
+` [left, right, comp_raw] = raw_pd_extract(raw_image, pd_pattern)`
 
 To extract the two PD image and compensate the original picture with nearest pixels
+
+### MCC test
+` test_mcc(in_file, out_file)'
+
+Test the mcc diff and generate the report
+
+`test_mcc_gui(num)`
+
+A GUI version to test mcc diff and generate report
