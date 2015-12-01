@@ -4,5 +4,6 @@
 
 ## Usage
 ### Raw Picture Read
-> data = read_qualcomm_raw(file_path, pixel_in_width, pixel_in_height, format)
+` data = read_qualcomm_raw(file_path, pixel_in_width, pixel_in_height, format)`
+
 
