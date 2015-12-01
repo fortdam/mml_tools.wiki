@@ -20,7 +20,7 @@ Display the raw picture which is returned from "read_qualcomm_raw()"
 To extract the two PD image and compensate the original picture with nearest pixels
 
 ### MCC test
-` test_mcc(in_file, out_file)'
+` test_mcc(in_file, out_file)`
 
 Test the mcc diff and generate the report
 
