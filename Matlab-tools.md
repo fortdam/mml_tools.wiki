@@ -5,9 +5,9 @@
 
 ## Usage
 ### Raw Picture Read
-` data = read_qualcomm_raw(file_path, width, height, format);
- file_path: The full path of the input file;
- width/height: count in pixels;
- format: the format, be 'm10' or 'q10'`
+` data = read_qualcomm_raw(file_path, width, height, format);`
 
+### Show Raw Picture
+Display the raw picture which is returned from "read_qualcomm_raw()"
+` show_raw_pic(data, pattern)`
 
